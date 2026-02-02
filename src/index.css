@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ramp-black: #000000;
+  --color-ramp-white: #FFFFFF;
+  --color-ramp-green: #39FF14;
+  --color-ramp-gray: #F5F5F5;
+  --color-ramp-text: #000000;
+  --color-ramp-text-secondary: #525252;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  @keyframes float-slow {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes spin-slow {
+    from {
+      transform: rotate(0deg);
+    }
+
+    to {
+      transform: rotate(360deg);
+    }
+  }
+
+  @keyframes pulse-slow {
+
+    0%,
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    50% {
+      opacity: 0.8;
+      transform: scale(0.95);
+    }
+  }
+}
+
+:root {
+  background-color: var(--color-ramp-white);
+  color: var(--color-ramp-text);
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  letter-spacing: -0.025em;
+  /* tracking-tight */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Utilities for animations */
+.animate-float-slow {
+  animation: float-slow 6s ease-in-out infinite;
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}

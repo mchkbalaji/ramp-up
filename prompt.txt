@@ -1,0 +1,50 @@
+# prompt.txt
+Role: Expert Front-End Developer and UI/UX Designer specialized in creating high-converting, minimalist web experiences.
+
+Objective: Build a responsive, single-page landing page for a fitness startup named "RampUp" that details two core services: a Dumbbell Subscription (exchange program) and a Gear Marketplace.
+
+Design Aesthetic & Brand Guidelines:
+*   **Theme:** Dark mode, high-contrast, professional minimalism inspired by Uber's dark UI.
+*   **Palette:**
+    *   Primary Background: Deep Black (`#000000`)
+    *   Text/Secondary: White (`#FFFFFF`) or Light Gray (`#E0E0E0`)
+    *   Accent Color (Primary CTA/Highlights): Radium Neon Green (`#39FF14`) – use sparingly for maximum impact.
+*   **Typography:** Use a clean, modern, bold sans-serif font (e.g., 'Inter', 'Montserrat', or system default 'Helvetica Neue').
+*   **Visuals:** Must use the wireframe vector illustration style from the source image provided in context (green glowing lines on black background).
+
+Page Structure & Content:
+
+1.  **Header/Navigation:**
+    *   Logo: `SWAPPFIT` (Left aligned, green text)
+    *   Links (Right aligned): `Subscription`, `Marketplace`, `Login`, `Get Started` (Green background button, white text).
+
+2.  **Hero Section:**
+    *   **Headline (Large, bold white text):** `EVOLVE YOUR HOME GYM. SWAP. SELL. SWEAT.`
+    *   **Main Visual:** A large, striking 3D wireframe graphic of a dumbbell (neon green glow effect).
+
+3.  **Features Section (Two Columns/Cards):**
+    *   **Card 1: Dumbbell Subscription** (Dark Gray Card background)
+        *   Heading: `DUMBBELL SUBSCRIPTION` (Green Text)
+        *   Subtext: `Never Outgrow Your Strength`
+        *   Feature List (Use bullet points or icons):
+            *   Seamless weight exchange.
+            *   Effortless upgrades.
+            *   Delivered to door.
+        *   Visual: A simple graphic showing 5kg -> 7.5kg -> 10kg progression with green arrows.
+    *   **Card 2: Gear Marketplace** (Dark Gray Card background)
+        *   Heading: `GEAR MARKETPLACE` (Green Text)
+        *   Subtext: `Your Used Gear, New Power`
+        *   Feature List:
+            *   Buy & Sell used accessories.
+            *   Connect with local fitness enthusiasts.
+            *   Sustainably.
+        *   Visual: A simple shopping cart icon with recycling arrows.
+
+4.  **CTA Footer Section:**
+    *   **Button (Large, centered, Neon Green background):** `JOIN NOW & TRANSFORM`
+    *   **Footer Links (Minimal, bottom center):** `Privacy Policy`, `Terms of Service` (Small gray text).
+
+Technical Requirements & Notes:
+*   Ensure smooth scrolling and responsive design for mobile views (cards should stack vertically).
+*   Prioritize CSS animations and transitions that use the neon green accent color for hover states and focus rings.
+*   Use semantic HTML5 structure.
